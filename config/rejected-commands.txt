@@ -1,0 +1,5 @@
+sudo *
+rm -rf /*
+rm -rf --no-preserve-root /
+
+# commands that are automatically rejected

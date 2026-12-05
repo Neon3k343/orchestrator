@@ -1,0 +1,9 @@
+git pull *
+apt install *
+apt update *
+apk add *
+pkg install *
+cd *
+ls *
+
+# and so on, only safe, non-destructive commands that will run on the system, not in a container
